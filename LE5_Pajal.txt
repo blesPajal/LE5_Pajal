@@ -1,0 +1,20 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+    int number;
+    int totalSum = 0;
+    printf("Enter a positive numbers to ADD(zero or negative number to STOP): \n\n");
+    
+    do  {
+        printf("Enter a number: ");
+        scanf("%d", &number);
+        if (number > 0) {
+        totalSum += number;
+        }
+    } while (number > 0);
+    printf("Total sum is: %d\n", totalSum);
+    
+
+    return 0;
+}
